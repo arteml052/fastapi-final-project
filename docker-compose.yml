@@ -1,0 +1,22 @@
+services:
+  todo_app:
+    build: ./todo_app
+    container_name: artem-todo-app
+    ports:
+      - "8000:80"
+    volumes:
+      - todo_data:/app/data
+
+  shorturl_app:
+    build: ./shorturl_app
+    container_name: artem-shorturl-app
+    ports:
+      - "8001:80"
+    volumes:
+      - shorturl_data:/app/data
+
+volumes:
+  todo_data:
+    name: todo_data
+  shorturl_data:
+    name: shorturl_data
