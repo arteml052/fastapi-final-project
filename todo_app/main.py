@@ -1,5 +1,3 @@
-"""A small ToDo REST API backed by SQLite."""
-
 from __future__ import annotations
 
 import os
